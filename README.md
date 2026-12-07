@@ -15,7 +15,7 @@ HABIT was built under cooperative agreement W911NF-25-2-0080 (Army Contracting C
 
 ## Which code this describes
 
-This repository, `Sawyer-Laboratory/HABIT`, is the open-source release made at the close of the award (December 2026). Its `main` and `finance` branches hold the research platform, copied from the `finance` branch of the lab's development repository (commit 533e3e1, 2026-04-23); its `preview` branch holds the Enron-only conference demo (commit 05f609e, 2026-06-09). The development repositories, `Sawyer-Laboratory/2026-SLab-HABIT` and `Sawyer-Laboratory/2025_HABIT_Jacopo`, keep the commit history; their `main` is a July 2025 prototype with no database. These documents describe `finance`, with `preview` differences noted where they exist.
+This repository, `Sawyer-Laboratory/SawyerLab-HABIT`, is the open-source release made at the close of the award (December 2026). Its `main` and `finance` branches hold the research platform, copied from the `finance` branch of the lab's development repository (commit 533e3e1, 2026-04-23); its `preview` branch holds the Enron-only conference demo (commit 05f609e, 2026-06-09). The development repositories, `Sawyer-Laboratory/2026-SLab-HABIT` and `Sawyer-Laboratory/2025_HABIT_Jacopo`, keep the commit history; their `main` is a July 2025 prototype with no database. These documents describe `finance`, with `preview` differences noted where they exist.
 
 ## Stack in one paragraph
 

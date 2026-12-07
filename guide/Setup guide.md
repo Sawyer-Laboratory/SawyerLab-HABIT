@@ -2,7 +2,7 @@
 
 How to stand up a copy of the HABIT platform from the source code: the accounts you need, the configuration the app reads, the database schema, and how to run it locally and in production. The first half is general, because any platform of this shape (a Next.js app over a hosted Postgres with an LLM provider and a transactional-email provider) is set up the same way. The second half is the HABIT specifics, with our Supabase schema as the worked example.
 
-This guide is written against the `finance` branch of `Sawyer-Laboratory/2026-SLab-HABIT` (head 533e3e1, 2026-04) and the `preview` branch (head 05f609e, 2026-06-09) for demo mode; both are copied into the public release, `Sawyer-Laboratory/HABIT`, under the same branch names. The development repository's `main` branch is a July 2025 prototype with no database and is not what this guide describes.
+This guide is written against the `finance` branch of `Sawyer-Laboratory/2026-SLab-HABIT` (head 533e3e1, 2026-04) and the `preview` branch (head 05f609e, 2026-06-09) for demo mode; both are copied into the public release, `Sawyer-Laboratory/SawyerLab-HABIT`, under the same branch names. The development repository's `main` branch is a July 2025 prototype with no database and is not what this guide describes.
 
 No secret appears in this guide. Every configuration value is given by name only; the values live in your own provider dashboards and in a local `.env.local` file that is never committed.
 
@@ -110,8 +110,8 @@ Enable realtime on `messages`. The Developer guide's data-model section carries 
 ### 2.4 Running locally
 
 ```bash
-git clone https://github.com/Sawyer-Laboratory/HABIT.git
-cd HABIT
+git clone https://github.com/Sawyer-Laboratory/SawyerLab-HABIT.git
+cd SawyerLab-HABIT
 git checkout finance
 npm install
 ```
