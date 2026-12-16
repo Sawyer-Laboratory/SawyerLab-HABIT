@@ -11,7 +11,6 @@ HABIT was built under cooperative agreement W911NF-25-2-0080 (Army Contracting C
 | [User guide](guide/User%20guide.md) | Researchers running a session; confederates | What a participant sees, step by step; the room types; the human-confederate links; moderation from the participant's side; how to get the data out |
 | [Developer guide](guide/Developer%20guide.md) | Anyone changing the code | Architecture, every API route, the chat and persona engine, the data model, where each behaviour lives |
 | [Setup guide](guide/Setup%20guide.md) | Anyone deploying a copy | Accounts, configuration variable names, database schema, local run, deployment; written generally first, then HABIT specifics |
-| [Known limitations](guide/Known%20limitations.md) | Everyone, before anything else | Security holes, research-method gaps, unsupported claims, bugs, repository state, and what a study would need first |
 
 ## Which code this describes
 

@@ -31,7 +31,7 @@ With Supabase the browser talks to the database directly using the **anon key**,
 
 - The browser needs to **insert** messages and read messages in its own room; it needs to **insert** survey rows. It never needs to read other participants' intake data.
 - Anything a researcher reads in bulk (intake, surveys, transcripts) is read through the Supabase dashboard, SQL, or a server route that uses the **service-role key**, which is server-only and never prefixed `NEXT_PUBLIC_`.
-- A policy of `USING (true)` for the anon role makes a table world-readable to anyone holding the bundle. That is the state HABIT's shipped SQL leaves the intake and survey tables in; see section 2.3 and the Known limitations document before any live use.
+- A policy of `USING (true)` for the anon role makes a table world-readable to anyone holding the bundle. That is the state HABIT's shipped SQL leaves the intake and survey tables in; see section 2.3 before any live use.
 
 ### 1.3 Realtime
 
@@ -91,7 +91,6 @@ The repository ships SQL for three tables and none for the other three. Apply th
 | `supabase_user_data_add_email.sql` | Adds an `email` column; redundant if the schema file was applied. |
 | `supabase_survey_schema.sql` | Creates `survey_responses` (post-chat survey: room_id, user_id, room_type, session_duration, five rating columns stored as text, suspected_ai, ai_suspicion_reason, improvements, would_participate_again, additional_comments). Open insert and select policies. |
 | `supabase_survey_schema_fix.sql` | Renames those policies; same effect. |
-| `supabase_disable_rls.sql` | Disables RLS on `survey_responses` entirely. Do not apply this in a live deployment. |
 | `supabase_exit_survey_schema.sql` | Creates `exit_surveys` (Scotobot and Enron tracks: user_id, room_id, session_type, satisfaction_rating 1–5, feedback, session_duration). Open policies for anon and authenticated. |
 | `supabase_exit_survey_update.sql` | Adds `email`, `send_csi_info`, `send_csi_class` opt-in columns to `exit_surveys`. |
 

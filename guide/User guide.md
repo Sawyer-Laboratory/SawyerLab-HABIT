@@ -1,6 +1,6 @@
 # HABIT user guide
 
-This guide describes what a participant, a confederate and a study operator see and do on the HABIT platform as it exists on the `finance` branch of the repository (and, with the differences noted at the end, on the `preview` branch). It describes behaviour that is in the code, not behaviour that was planned. Where a feature is present in the interface but does nothing, the guide says so. The companion documents are the [README](../README.md), the [Developer guide](Developer%20guide.md), the [Setup guide](Setup%20guide.md) and the [Known limitations](Known%20limitations.md).
+This guide describes what a participant, a confederate and a study operator see and do on the HABIT platform as it exists on the `finance` branch of the repository (and, with the differences noted at the end, on the `preview` branch). It describes behaviour that is in the code, not behaviour that was planned. Where a feature is present in the interface but does nothing, the guide says so. The companion documents are the [README](../README.md), the [Developer guide](Developer%20guide.md) and the [Setup guide](Setup%20guide.md).
 
 ## What the platform does
 

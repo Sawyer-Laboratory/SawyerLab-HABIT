@@ -1,6 +1,6 @@
 # HABIT developer guide
 
-This guide is for a developer who has to run, change or extend the HABIT platform. It describes the code on the `finance` branch of `Sawyer-Laboratory/2026-SLab-HABIT` (commit 533e3e1, 2026-04-23), which is the most complete version of the research platform. The `preview` branch (05f609e, 2026-06-09) is the same code without the finance workstation and with a demo-mode switch; the `main` branch is an early prototype with no database and is not described here. File paths are relative to the repository root. The companion documents are the [README](../README.md), the [User guide](User%20guide.md), the [Setup guide](Setup%20guide.md) and the [Known limitations](Known%20limitations.md).
+This guide is for a developer who has to run, change or extend the HABIT platform. It describes the code on the `finance` branch of `Sawyer-Laboratory/2026-SLab-HABIT` (commit 533e3e1, 2026-04-23), which is the most complete version of the research platform. The `preview` branch (05f609e, 2026-06-09) is the same code without the finance workstation and with a demo-mode switch; the `main` branch is an early prototype with no database and is not described here. File paths are relative to the repository root. The companion documents are the [README](../README.md), the [User guide](User%20guide.md) and the [Setup guide](Setup%20guide.md).
 
 ## Architecture in one paragraph
 
